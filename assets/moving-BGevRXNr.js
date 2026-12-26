@@ -1,0 +1,1 @@
+import{$ as e,Q as t,Z as n,et as r,pt as i,tt as a}from"./index-Brk0Led1.js";function o(o,s){if(!s)return o;let c=e(new i).onObjectUpdate(({object:e},t)=>{t.value.copy(e.userData.was??e.matrixWorld)});return o.mrtNode=s(r(c.mul(a(t,1)).xyz),r(n.mul(a(t,1)).xyz)),o}function s(e){(e.userData.was??=new i).copy(e.matrixWorld)}export{s as n,o as t};
