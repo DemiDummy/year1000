@@ -1,0 +1,1 @@
+import{Nt as e,_t as t,bt as n,gt as r,vt as i,yt as a}from"./index-DA_xo6e3.js";function o(o,s){if(!s)return o;let c=i(new e).onObjectUpdate(({object:e},t)=>{t.value.copy(e.userData.was??e.matrixWorld)});return o.mrtNode=s(a(c.mul(n(t,1)).xyz),a(r.mul(n(t,1)).xyz)),o}function s(t){(t.userData.was??=new e).copy(t.matrixWorld)}export{s as n,o as t};
