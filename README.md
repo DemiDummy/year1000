@@ -11,7 +11,7 @@ Two battles, chosen on the start page:
 - **The town:** 1,000 against 5,000, on foot, about 15 minutes.
 - **The fortress:** 2,000 against 8,000, with a gun truck and a tank, against stone walls, towers and a keep, about 20 minutes.
 
-**Play it at https://demidummy.github.io/year1000/** (desktop browser with WebGPU, a real graphics card, mouse and keyboard or a gamepad.
+**Play it at https://demidummy.github.io/year1000/** (desktop browser with WebGPU, a real graphics card, mouse and keyboard, or a controller such as the PS5 one.
 The first visit downloads up to about 107 MB.)
 
 An early version.
@@ -19,7 +19,7 @@ An early version.
 ## Orders
 
 1 follow me, 2 charge, 3 hold, 4 shield wall. Keep the key down to give the order to everybody. 5 takes the rocket launcher, E gets you
-into the truck or the tank and out again. All keys are in the game under "Controls".
+into the truck or the tank and out again. On a PS5 controller △ gets you in and out, the arrows give the orders. All keys and buttons are in the game under "Controls".
 
 ## Credits
 
